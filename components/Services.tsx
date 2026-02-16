@@ -38,7 +38,7 @@ export default function Services() {
                 </div>
 
                 {/* Flex container for smooth accordion effect */}
-                <div className="flex flex-col lg:flex-row gap-4 h-[600px] lg:h-[500px]">
+                <div className="flex flex-col lg:flex-row gap-4 h-auto lg:h-[600px]">
                     {config.services.map((service, index) => {
                         const Icon = iconMap[service.icon] || Dumbbell;
                         const isHovered = hoveredIndex === index;
@@ -48,7 +48,7 @@ export default function Services() {
                         return (
                             <div
                                 key={index}
-                                className={`group relative overflow-hidden border border-neutral-800 bg-neutral-900 transition-all duration-700 ease-[cubic-bezier(0.25,0.46,0.45,0.94)] cursor-pointer ${isHovered ? "lg:flex-[3] bg-neutral-800 border-[var(--color-neon)]" : "lg:flex-1"
+                                className={`group relative overflow-hidden border border-neutral-800 bg-neutral-900 transition-all duration-700 ease-[cubic-bezier(0.25,0.46,0.45,0.94)] cursor-pointer min-h-[300px] lg:min-h-0 ${isHovered ? "lg:flex-[3] bg-neutral-800 border-[var(--color-neon)]" : "lg:flex-1"
                                     } ${isShrink ? "opacity-50 grayscale" : "opacity-100"}`}
                                 onMouseEnter={() => setHoveredIndex(index)}
                                 onMouseLeave={() => setHoveredIndex(null)}

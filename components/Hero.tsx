@@ -52,7 +52,7 @@ export default function Hero() {
                         <span className="w-12 h-[2px] bg-[var(--color-neon)]"></span>
                     </div>
 
-                    <h1 className="text-5xl md:text-8xl lg:text-9xl font-black text-white mb-6 tracking-tighter uppercase leading-[0.9]">
+                    <h1 className="text-6xl md:text-8xl lg:text-9xl font-black text-white mb-6 tracking-tighter uppercase leading-[0.9]">
                         {/* Split headline for impact */}
                         <span className="block text-transparent bg-clip-text bg-gradient-to-b from-white to-neutral-500">
                             ENERJİNİ
@@ -62,9 +62,9 @@ export default function Hero() {
                         </span>
                     </h1>
 
-                    <p className="text-xl text-neutral-300 max-w-2xl mx-auto mb-10 font-light leading-relaxed border-l-2 border-[var(--color-neon)] pl-4 text-left">
+                    <p className="text-base md:text-xl text-neutral-300 max-w-2xl mx-auto mb-10 font-light leading-relaxed border-l-2 border-[var(--color-neon)] pl-4 text-left">
                         {config.hero.headline}<br />
-                        <span className="text-neutral-500 text-lg mt-2 block italic">
+                        <span className="text-neutral-500 text-sm md:text-lg mt-2 block italic">
                             "Profesyonel ekipmanlar, şampiyonların tercihi."
                         </span>
                     </p>
