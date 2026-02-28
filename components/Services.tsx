@@ -4,6 +4,7 @@ import { config } from "@/data/config";
 import { ArrowUpRight, Dumbbell, Timer, Users, Scale } from "lucide-react";
 import { useState } from "react";
 import Image from "next/image";
+import { motion } from "framer-motion";
 
 // Lucide ikonlarını map'lemek için helper obje
 const iconMap: { [key: string]: any } = {
@@ -24,21 +25,39 @@ export default function Services() {
 
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                 <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
-                    <div className="max-w-2xl">
+                    <motion.div
+                        initial={{ opacity: 0, y: 20 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, margin: "-100px" }}
+                        transition={{ duration: 0.6, ease: "easeOut" }}
+                        className="max-w-2xl"
+                    >
                         <span className="text-[var(--color-neon)] font-bold tracking-widest uppercase text-sm mb-2 block">
                             Potansiyelini Keşfet
                         </span>
                         <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-white uppercase tracking-tighter leading-[0.9]">
                             Sınırlarını <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-neon)] to-emerald-600">Zorla.</span>
                         </h2>
-                    </div>
-                    <p className="text-neutral-400 max-w-md text-sm md:text-base leading-relaxed border-l border-neutral-800 pl-6">
+                    </motion.div>
+                    <motion.p
+                        initial={{ opacity: 0, x: 20 }}
+                        whileInView={{ opacity: 1, x: 0 }}
+                        viewport={{ once: true, margin: "-100px" }}
+                        transition={{ duration: 0.6, delay: 0.2, ease: "easeOut" }}
+                        className="text-neutral-400 max-w-md text-sm md:text-base leading-relaxed border-l border-neutral-800 pl-6"
+                    >
                         EnerGyM olarak, her seviyeden sporcuya hitap eden geniş hizmet yelpazemizle, hedeflerinize ulaşmanız için yanınızdayız.
-                    </p>
+                    </motion.p>
                 </div>
 
                 {/* Flex container for smooth accordion effect */}
-                <div className="flex flex-col lg:flex-row gap-4 h-auto lg:h-[600px]">
+                <motion.div
+                    initial={{ opacity: 0, y: 40 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, margin: "-50px" }}
+                    transition={{ duration: 0.8, delay: 0.3, ease: [0.25, 0.46, 0.45, 0.94] }}
+                    className="flex flex-col lg:flex-row gap-4 h-auto lg:h-[600px]"
+                >
                     {config.services.map((service, index) => {
                         const Icon = iconMap[service.icon] || Dumbbell;
                         const isHovered = hoveredIndex === index;
@@ -97,7 +116,7 @@ export default function Services() {
                             </div>
                         );
                     })}
-                </div>
+                </motion.div>
             </div>
         </section>
     );

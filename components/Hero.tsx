@@ -2,6 +2,7 @@
 
 import { config } from "@/data/config";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight, MapPin } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -9,25 +10,21 @@ export default function Hero() {
     return (
         <section className="relative h-screen flex items-center justify-center overflow-hidden bg-neutral-900">
             {/* Background Video/Image */}
-            <div className="absolute inset-0 z-0 select-none pointer-events-none">
-                <div className="absolute inset-0 bg-neutral-900/50 z-10" /> {/* Dark overlay */}
+            <div className="absolute inset-0 z-0 select-none pointer-events-none bg-black">
+                {/* Image Background */}
+                <Image
+                    src={config.images.heroBg}
+                    alt="EnerGyM Kepez Fitness Salonu"
+                    fill
+                    priority
+                    className="object-cover opacity-40"
+                    sizes="100vw"
+                />
 
-                {/* Video Background */}
-                <video
-                    autoPlay
-                    loop
-                    muted
-                    playsInline
-                    className="w-full h-full object-cover opacity-70"
-                    poster={config.images.heroBg}
-                    suppressHydrationWarning={true}
-                >
-                    <source src={config.hero.video} type="video/mp4" />
-                    {/* Fallback if video missing */}
-                </video>
-
-                {/* Gradient Overlay for Text Readability */}
-                <div className="absolute inset-0 bg-gradient-to-t from-neutral-900 via-transparent to-neutral-900/60 z-20" />
+                {/* Dark Overlays for Text Readability */}
+                <div className="absolute inset-0 bg-black/40 z-10" />
+                <div className="absolute inset-0 bg-gradient-to-t from-neutral-900 via-neutral-900/80 to-transparent z-20" />
+                <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-transparent to-transparent z-20" />
             </div>
 
             {/* Kinetic Typography Marquee - Background Layer */}
@@ -79,7 +76,7 @@ export default function Hero() {
                         </Link>
 
                         <Link
-                            href="#location"
+                            href="#iletişim"
                             className="w-full sm:w-auto px-8 py-4 font-bold text-lg uppercase tracking-wide text-white border border-neutral-600 hover:border-[var(--color-neon)] hover:text-[var(--color-neon)] transition-all rounded-none flex items-center justify-center gap-2 backdrop-blur-sm bg-neutral-900/30"
                         >
                             <MapPin className="w-5 h-5" />

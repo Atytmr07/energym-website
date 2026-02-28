@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import Features from "@/components/Features";
 import Services from "@/components/Services";
 import Gallery from "@/components/Gallery";
+import BmiCalculator from "@/components/BmiCalculator";
 import Location from "@/components/Location";
 import Footer from "@/components/Footer";
 
@@ -14,6 +15,7 @@ export default function Home() {
       <Features />
       <Services />
       <Gallery />
+      <BmiCalculator />
       <Location />
       <Footer />
     </main>

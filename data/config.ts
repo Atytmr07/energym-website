@@ -1,6 +1,7 @@
 export const config = {
   business: {
     name: "EnerGyM",
+    url: "https://energym.tr",
     slogan: "Hareket Et, Değişimi Başlat.",
     phone: "0544 791 97 88",
     whatsappLink: "https://wa.me/905447919788",
@@ -15,7 +16,6 @@ export const config = {
     subhead: "Barış Manço Bulvarı üzerinde, tam donanımlı ekipmanlar ve profesyonel ortam.",
     ctaPrimary: "FİYAT BİLGİSİ AL",
     ctaSecondary: "YOL TARİFİ",
-    video: "/videos/hero-gym.mp4", // Placeholder for local video
   },
 
   features: [
@@ -38,7 +38,7 @@ export const config = {
 
   services: [
     {
-      title: "Fitness & Vücut Geliştirme",
+      title: "Vücut Geliştirme",
       description: "En son teknoloji ekipmanlarla kas kütlenizi artırın ve formunuzu koruyun.",
       icon: "Dumbbell",
       image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1470&auto=format&fit=crop"
@@ -54,12 +54,6 @@ export const config = {
       description: "Uzman eğitmenlerimizle birebir çalışarak hedeflerinize hızlı ulaşın.",
       icon: "Users",
       image: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=1470&auto=format&fit=crop"
-    },
-    {
-      title: "Kilo Alma & Verme",
-      description: "Size özel beslenme ve antrenman programlarıyla ideal kilonuza ulaşın.",
-      icon: "Scale",
-      image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1470&auto=format&fit=crop"
     }
   ],
 
@@ -68,7 +62,7 @@ export const config = {
 
   // Placeholder images for now (using Unsplash or similar if needed, but we'll use solid colors/text first)
   images: {
-    heroBg: "/images/hero-bg.jpg",
+    heroBg: "/images/foto2.jpg",
     gallery: [
       "/images/foto1.jpg",
       "/images/foto2.jpg",

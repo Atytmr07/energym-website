@@ -1,13 +1,13 @@
 "use client";
 
 import { config } from "@/data/config";
-import { MapPin } from "lucide-react";
+import { MapPin, Phone } from "lucide-react";
 
 export default function Location() {
     const mapSrc = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3189.0141504347202!2d30.677426500000003!3d36.9378291!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14c38f7695a51d5f%3A0x114ae1ea741af8a8!2sEnerGyM!5e0!3m2!1str!2str!4v1771279202087!5m2!1str!2str";
 
     return (
-        <section id="location" className="py-24 bg-neutral-900 border-t border-neutral-800">
+        <section id="iletişim" className="py-24 bg-neutral-900 border-t border-neutral-800">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                     <div>
@@ -32,6 +32,16 @@ export default function Location() {
                                 <div>
                                     <h4 className="text-white font-bold uppercase mb-1">Adres</h4>
                                     <p className="text-neutral-400">{config.business.address}</p>
+                                </div>
+                            </div>
+
+                            <div className="flex items-start gap-4">
+                                <div className="bg-neutral-800 p-3 text-[var(--color-neon)]">
+                                    <Phone size={24} />
+                                </div>
+                                <div>
+                                    <h4 className="text-white font-bold uppercase mb-1">Telefon</h4>
+                                    <p className="text-neutral-400">{config.business.phone}</p>
                                 </div>
                             </div>
                         </div>
